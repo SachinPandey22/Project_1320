@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
